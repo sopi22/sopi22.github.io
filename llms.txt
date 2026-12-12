@@ -1,6 +1,6 @@
 # Jhoana Sophia Munar (sopi22)
 
-> IT Student · Web Design & Development. BS Information Technology student, passionate about software development, web design, and digital media. Experienced in C++ and HTML/CSS.
+> IT Student · Web Design & Development. BS Information Technology student at Mapúa University, passionate about software development, web design, and digital media. Experienced in C++ and HTML/CSS.
 
 ## Projects
 - [chronobot](https://github.com/sopi22/chronobot): a Telegram reminder bot that asks when a time is unclear instead of guessing.
